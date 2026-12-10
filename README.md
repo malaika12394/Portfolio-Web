@@ -1,0 +1,1 @@
+# This is my Portfolio Website, made it with HTML & CSS, I am just a beginner. I am currently learning full-stack development , Therefore, I am gonna start to learn JS, Then I'll add the JS in this web. & also This is my first ever project. so don't judge plz (hehe)..
